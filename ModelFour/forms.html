@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            Model Four
+        </title>
+    </head>
+    <body>
+        <!-- Exercise 4.1 -->
+        <h1>User Registration Form</h1>
+        <form>
+            <label>Name</label>
+            <input type="text" placeholder="Name"><br><br>
+
+            <label>Email:</label>
+            <input type="email" required placeholder="Email"><br><br>
+
+            <label>Password:</label>
+            <input type="password" placeholder="Password"><br><br>
+
+            <label>Date of Birth:</label>
+            <input type="date"><br><br>
+
+            <label>Upload File:</label>
+            <input type="file"><br><br>
+
+            <input type="submit" value="Submit">
+        </form>
+
+        <!-- Exercise 4.2 -->
+        <h1>User Preferences</h1>
+        <form>
+            <label>About Me</label>
+            <textarea rows="4" cols="40" placeholder="Write your information...."></textarea><br><br>
+            <label>Choose Country:</label>
+            <select>
+                <option value="jo">Jordan</option>
+                <option value="lbn">Lebanon</option>
+                <option value="ksa">Saudi Arabia</option>
+            </select><br><br>
+            <fieldset >
+                <legend>Contact Preference</legend>
+                <input type="radio" name="contact" value="email"> 
+                <label>Email</label><br>
+                <input type="radio" name="contact" value="phone">
+                <label>Phone</label><br>
+            </fieldset>
+        </form>
+        <br>
+
+        <!-- Exercise 4.3 -->
+        <form action="https://example.com/submit" method="GET" target="_blank" autocomplete="off">
+            <label>Email:</label>
+            <input type="email" name="email" required>
+            <input type="submit" value="Send">
+        </form><br>
+
+        <!-- Exercise 4.4 -->
+        <h1>Survey Form</h1>
+        <form>
+            <label>Username:</label>
+            <input type="text" placeholder="Name" maxlength="10" required><br><br>
+
+            <label>Age:</label>
+            <input type="number" min="18" max="60"><br><br>
+
+            <label>Favorite Language:</label>
+            <input type="text" list="langs">
+            <datalist id="langs">
+                <option value="HTML">
+                <option value="CSS">
+                <option value="JavaScript">
+                <option value="Python">
+            </datalist>
+            <input type="submit" value="Send">
+        </form>
+    </body>
+</html>
